@@ -60,32 +60,29 @@ plugins:
 author:
   name   : "Junhyung Huh"
   avatar : "/assets/images/ai-gen-profile.jpeg"
-  bio    : "Call me Jun. I'm working as junior full-stack programmer.\n Javascript, Python, and Java are my programming languages.\n I like Comics, Workout, and Running."
+  bio    : "Backend developer with 3 years of commercial experience building and maintaining web applications in Python and Java/Spring Boot with PostgreSQL. Extended an insider threat monitoring product used by major banks, working across a monitoring app for security teams and an employee-facing portal secured by client SSO. Master of IT (Software Development) graduate."
   links:
-    - label: "Website"
+    - label: "Portfolio"
       icon: "fas fa-fw fa-link"
-      url: "https://"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
+      url: "https://portfolio-ten-navy-42.vercel.app/"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/junhyung-huh/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/goonle"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/new_try_jun"
 
 footer:
   links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
+    - label: "Portfolio"
+      icon: "fas fa-fw fa-link"
+      url: "https://portfolio-ten-navy-42.vercel.app/"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/junhyung-huh/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/goonle"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
 
 defaults:
   # _posts

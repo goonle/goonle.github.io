@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "ask": [
+      "Edit",
+      "Write"
+    ],
+    "deny": [
+      "Edit(/data/**)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/.env)",
+      "Read(./**/.env.*)",
+      "Read(./secrets/**)",
+      "Read(./**/credentials*.json)",
+      "Read(./**/service-account*.json)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(**/Interview Brief*.pdf)",
+      "Bash(cat:*.env*)",
+      "Bash(type:*.env*)"
+    ]
+  }
+}
